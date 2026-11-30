@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+f7a777ecc7972e7569b7d903266dc0e00fd719edc8b53c0957e480cb198c98d5  sc_horror_win_lin_v1.0.0.zip
+80942c07f104a63f85e07e930339140664ea5bd40683704a4ec0597702663c5f  install_horror.ps1
